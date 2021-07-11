@@ -1,4 +1,4 @@
-Welcome to the auralfy wiki!
+Welcome to the Auralfy wiki! Auralfy is a music playing/visualization app that is styled in the theme of a futuristic-retro jukebox inspired by Spotify!
 
 
 ## [MVP List](https://github.com/aMoss5150/auralfy/wiki/MVP-List)
