@@ -11,4 +11,4 @@ Welcome to the auralfy wiki!
 
 ##  [Front-end Routes](https://github.com/aMoss5150/Ellie-The-Etsy-Clone/wiki/Front-End-Routes)
 
-## Check out the original site at [Spotify](spotify.com)!!!
+## Check out the original site at [Spotify](https://open.spotify.com/)!!!
