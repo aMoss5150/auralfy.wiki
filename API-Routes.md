@@ -1,5 +1,5 @@
-# API Routes
-    * all requests in and out of app will be accessed via a route
+
+    * all requests in and out of app will be accessed via an API route
 
 ## user
 ### "api/user/"
