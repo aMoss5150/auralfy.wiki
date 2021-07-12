@@ -22,7 +22,7 @@
 
 ## Relations/List
     * Many to many logic employed to create relationships between songs on list
-    * CRUD functionality to
+    * CRUD functionality
 
 ## AWS storage
     * AWS utilized for song storage and playback
