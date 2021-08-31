@@ -15,11 +15,11 @@
 ## songs
 ### "api/songs/"
     * accessed internally
-    * for song link, image and information
+    * for song link, image and Spotify "audio features" information
 
 ## relations
 ### 'api/relations/
     * accessed internally to create song relationships
     * a relationship is created to show that a song belongs to a certain list
-    * get - post - patch - delete
+    * get - post - delete
 
