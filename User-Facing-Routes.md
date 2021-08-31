@@ -12,3 +12,8 @@
 
 * This will be the splash/landing page
 * Will have Sign-Up and Login buttons that will show and hide forms on page
+
+## "/vibe"
+
+* This will be the vibe player page
+* Where the vibe player visualizer will live
